@@ -5,7 +5,7 @@
 ## Statistics
 
 - **Solved in this topic:** 1
-- **Repository coverage:** 3.7% of 27 solved problems
+- **Repository coverage:** 3.57% of 28 solved problems
 
 ## Difficulty Distribution
 
@@ -19,7 +19,7 @@
 
 | # | Problem | Difficulty | Languages | GitHub | LeetCode | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | Add Two Numbers | Medium | C++ | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0002-add-two-numbers) | [Problem](https://leetcode.com/problems/add-two-numbers) | 2026-11-01T10:55:23Z |
+| 2 | Add Two Numbers | Medium | C++ | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0002-add-two-numbers) | [Problem](https://leetcode.com/problems/add-two-numbers) | 2026-11-08T10:56:10Z |
 
 ## Links
 
