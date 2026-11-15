@@ -19,7 +19,7 @@
 
 | # | Problem | Difficulty | Languages | GitHub | LeetCode | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1971 | Find if Path Exists in Graph | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/1971-find-if-path-exists-in-graph) | [Problem](https://leetcode.com/problems/find-if-path-exists-in-graph) | 2026-11-08T10:56:10Z |
+| 1971 | Find if Path Exists in Graph | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/1971-find-if-path-exists-in-graph) | [Problem](https://leetcode.com/problems/find-if-path-exists-in-graph) | 2026-11-15T11:41:02Z |
 
 ## Links
 

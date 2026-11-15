@@ -19,9 +19,9 @@
 
 | # | Problem | Difficulty | Languages | GitHub | LeetCode | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- |
-| 997 | Find the Town Judge | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0997-find-the-town-judge) | [Problem](https://leetcode.com/problems/find-the-town-judge) | 2026-11-08T10:56:10Z |
-| 1971 | Find if Path Exists in Graph | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/1971-find-if-path-exists-in-graph) | [Problem](https://leetcode.com/problems/find-if-path-exists-in-graph) | 2026-11-08T10:56:10Z |
-| 3898 | Find the Degree of Each Vertex | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/3898-find-the-degree-of-each-vertex) | [Problem](https://leetcode.com/problems/find-the-degree-of-each-vertex) | 2026-11-08T10:56:10Z |
+| 997 | Find the Town Judge | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0997-find-the-town-judge) | [Problem](https://leetcode.com/problems/find-the-town-judge) | 2026-11-15T11:41:02Z |
+| 1971 | Find if Path Exists in Graph | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/1971-find-if-path-exists-in-graph) | [Problem](https://leetcode.com/problems/find-if-path-exists-in-graph) | 2026-11-15T11:41:02Z |
+| 3898 | Find the Degree of Each Vertex | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/3898-find-the-degree-of-each-vertex) | [Problem](https://leetcode.com/problems/find-the-degree-of-each-vertex) | 2026-11-15T11:41:02Z |
 
 ## Links
 
