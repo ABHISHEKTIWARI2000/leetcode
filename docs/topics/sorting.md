@@ -19,8 +19,8 @@
 
 | # | Problem | Difficulty | Languages | GitHub | LeetCode | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- |
-| 645 | Set Mismatch | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0645-set-mismatch) | [Problem](https://leetcode.com/problems/set-mismatch) | 2026-11-22T12:09:41Z |
-| 1365 | How Many Numbers Are Smaller Than the Current Number | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) | [Problem](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number) | 2026-11-22T12:09:41Z |
+| 645 | Set Mismatch | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0645-set-mismatch) | [Problem](https://leetcode.com/problems/set-mismatch) | 2026-11-29T12:49:25Z |
+| 1365 | How Many Numbers Are Smaller Than the Current Number | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) | [Problem](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number) | 2026-11-29T12:49:25Z |
 
 ## Links
 

@@ -19,7 +19,7 @@
 
 | # | Problem | Difficulty | Languages | GitHub | LeetCode | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- |
-| 84 | Largest Rectangle in Histogram | Hard | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0084-largest-rectangle-in-histogram) | [Problem](https://leetcode.com/problems/largest-rectangle-in-histogram) | 2026-11-22T12:09:41Z |
+| 84 | Largest Rectangle in Histogram | Hard | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/0084-largest-rectangle-in-histogram) | [Problem](https://leetcode.com/problems/largest-rectangle-in-histogram) | 2026-11-29T12:49:25Z |
 
 ## Links
 
