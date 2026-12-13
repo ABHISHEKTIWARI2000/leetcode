@@ -19,7 +19,7 @@
 
 | # | Problem | Difficulty | Languages | GitHub | LeetCode | Last Updated |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3898 | Find the Degree of Each Vertex | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/3898-find-the-degree-of-each-vertex) | [Problem](https://leetcode.com/problems/find-the-degree-of-each-vertex) | 2026-12-06T12:46:35Z |
+| 3898 | Find the Degree of Each Vertex | Easy | Python | [Source](https://github.com/ABHISHEKTIWARI2000/leetcode/tree/master/3898-find-the-degree-of-each-vertex) | [Problem](https://leetcode.com/problems/find-the-degree-of-each-vertex) | 2026-12-13T18:41:54Z |
 
 ## Links
 
